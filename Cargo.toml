@@ -1,0 +1,27 @@
+[package]
+name = "egg-exactly"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Brian Ward"]
+license = "MIT"
+description = "Egg, exactly. A zero-dependency egg timer library and CLI with a separate ice bath."
+readme = "README.md"
+repository = "https://github.com/sumoward/egg-timer-rust"
+homepage = "https://sumoward.github.io/egg-timer-site/"
+keywords = ["egg", "timer", "cooking", "terminal", "cli"]
+categories = ["command-line-utilities", "date-and-time"]
+default-run = "egg-timer"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "egg-timer"
+path = "src/bin/egg-timer.rs"
+
+[[bin]]
+name = "egg-exactly"
+path = "src/main.rs"
+
+[dependencies]
